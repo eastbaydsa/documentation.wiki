@@ -1,2 +1,4 @@
 ### Committees
-[New Member Development](https://github.com/eastbaydsa/documentation/wiki/New-Member-Development-Committee)
+## New Member Development
+## Committee B
+## Committee C
