@@ -6,5 +6,5 @@
 1. Enter your name as well as what committee is submitting the event. For new member events, we can say "Submitted by elected leaders representing a standing committee or working group"
 ![requestForm2](https://github.com/eastbaydsa/documentation/assets/13632588/cc3801da-ae36-403a-bc5c-94f868b949ec)
 
-
-
+1. Enter the name of the committee. For our purposes, we would say "New Member Development"
+![requestForm3](https://github.com/eastbaydsa/documentation/assets/13632588/2bfe40d6-7eaf-4d87-b80c-c5496454d45b)
