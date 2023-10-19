@@ -8,3 +8,7 @@
 
 1. Enter the name of the committee. For our purposes, we would say "New Member Development"
 ![requestForm3](https://github.com/eastbaydsa/documentation/assets/13632588/2bfe40d6-7eaf-4d87-b80c-c5496454d45b)
+
+1. The rest of the fields should be pretty self explanatory. However, note that you will want to select that this event is new member friendly (we are running new member cohorts after all) and you will want to make sure that you request a sign in form.
+![requestForm4a](https://github.com/eastbaydsa/documentation/assets/13632588/c2921d5a-bd6d-4895-8177-aa6814c50c3f)
+![requestForm4b](https://github.com/eastbaydsa/documentation/assets/13632588/a922317c-a5da-4ae6-9803-8ae44c45d495)
